@@ -1,0 +1,17 @@
+# 비밀 정보 / 실제 설정
+config.py
+.env
+
+# 런타임 데이터 (로그, 집계 JSON)
+Logs/
+Data/
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
+
+# 에디터 / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
